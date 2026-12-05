@@ -13,11 +13,15 @@ theme:
     - navigation.sections
     - navigation.top
     - search.suggest
+# Thai search: see hooks/thai_search.py
+hooks:
+  - hooks/thai_search.py
 plugins:
   - search:
       lang:
         - th
         - en
+      separator: '[\s\u200b\-\(\)]+'
   - i18n:
       docs_structure: suffix
       reconfigure_material: true
