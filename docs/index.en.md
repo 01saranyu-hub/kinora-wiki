@@ -29,7 +29,7 @@ An exercise RPG for Android: jump, squat, dash and block in front of your phone 
 !!! info "Wiki under construction"
     This wiki is a work in progress. Pages and numbers may change before launch.
 
-## Explore the wiki
+## Explore the wiki {#explore}
 
 <div class="grid cards" markdown>
 

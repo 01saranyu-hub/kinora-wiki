@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://01saranyu-hub.github.io/kinora-wiki/sitemap.xml

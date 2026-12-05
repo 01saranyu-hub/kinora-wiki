@@ -1,11 +1,11 @@
-# Element Reactions
+# Element Reactions {#element-reactions}
 
 !!! warning "Test content"
     This page holds partial data to test the layout. Numbers may change before launch and not every reaction is listed yet.
 
 Attacking a monster with an element leaves a **status** on it. Follow up with a matching element and you trigger a **reaction** that adds damage, and some reactions have extra effects.
 
-## Basic statuses
+## Basic statuses {#statuses}
 
 A status on a monster lasts 10 seconds.
 
@@ -16,7 +16,7 @@ A status on a monster lasts 10 seconds.
 | Dry | dry |
 | Burning | burning |
 
-## Tier 2 reactions (sample)
+## Tier 2 reactions (sample) {#tier-2}
 
 Every reaction in this table clears the status on the monster after it triggers.
 

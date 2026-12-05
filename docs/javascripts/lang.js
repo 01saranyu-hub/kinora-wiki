@@ -1,5 +1,5 @@
 /* Language choice.
-   - Clicking the language switcher saves the choice.
+   - Clicking the language switcher saves the choice and keeps the current #anchor.
    - Automatic redirect happens only on the Thai home page: to English when the saved choice
      is English, or, with nothing saved, when the browser's first language is not Thai.
    - Every other page (deep Thai links, all /en/ pages, the 404 page) stays where the link points. */
@@ -9,7 +9,9 @@
   function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[hreflang]");
-    if (a) save(a.getAttribute("hreflang"));
+    if (!a) return;
+    save(a.getAttribute("hreflang"));
+    if (location.hash) a.href = a.href.split("#")[0] + location.hash;
   });
   if ((document.documentElement.lang || "th") !== "th") return;
   var page = document.querySelector('link[rel="canonical"]');

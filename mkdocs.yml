@@ -3,6 +3,7 @@ site_url: https://01saranyu-hub.github.io/kinora-wiki/
 use_directory_urls: false
 theme:
   name: material
+  custom_dir: overrides
   font: false
   palette:
     scheme: slate
@@ -16,6 +17,7 @@ theme:
 # Thai search: see hooks/thai_search.py
 hooks:
   - hooks/thai_search.py
+  - hooks/page404.py
 plugins:
   - search:
       lang:
@@ -45,6 +47,16 @@ plugins:
             มอนสเตอร์: Monsters
             แมพ: Maps
             กาชา: Gacha
+# Known limitation (accepted): /en/sitemap.xml returns 404. The theme asks for it, but the single
+# sitemap.xml at the site root already lists both languages.
+# When the site gets its real domain, submit sitemap.xml in Google Search Console.
+# (No robots.txt here: bots only read the one at the domain root.)
+#
+# Heading anchors: every page that exists in more than one language must give its headings
+# the same id in each file, e.g. "## Title {#statuses}", so #links survive a language switch.
+#
+# not_found is ignored because the "coming soon" menu items below use "#". This also hides a
+# mistyped file name, so when adding a real page, check its file name in nav yourself.
 validation:
   nav:
     not_found: ignore
