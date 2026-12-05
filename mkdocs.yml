@@ -1,0 +1,62 @@
+site_name: Kinora Odyssey Wiki
+use_directory_urls: false
+theme:
+  name: material
+  font: false
+  palette:
+    scheme: slate
+    primary: deep purple
+    accent: amber
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      reconfigure_material: true
+      reconfigure_search: false
+      languages:
+        - locale: th
+          default: true
+          name: ไทย
+          build: true
+        - locale: en
+          name: English
+          build: true
+          nav_translations:
+            หน้าแรก: Home
+            เริ่มต้นเล่น: Getting Started
+            การควบคุม: Controls
+            ธาตุ: Elements
+            ปฏิกิริยาธาตุ: Element Reactions
+            ตัวละคร: Characters
+            อาวุธและอุปกรณ์: Weapons & Gear
+            มอนสเตอร์: Monsters
+            แมพ: Maps
+            กาชา: Gacha
+nav:
+  - หน้าแรก: index.md
+  - เริ่มต้นเล่น: "#"
+  - การควบคุม: "#"
+  - ธาตุ:
+      - ปฏิกิริยาธาตุ: element-reactions.md
+  - ตัวละคร: "#"
+  - อาวุธและอุปกรณ์: "#"
+  - มอนสเตอร์: "#"
+  - แมพ: "#"
+  - กาชา: "#"
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - tables
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/lang.js
