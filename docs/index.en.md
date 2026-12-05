@@ -6,7 +6,7 @@ hide:
 
 <div class="hero-img" markdown>
 
-![Kinora Odyssey](assets/hero.jpg)
+![Kinora Odyssey](assets/hero-en.jpg)
 
 <div class="hero-text" markdown>
 

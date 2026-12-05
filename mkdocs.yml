@@ -14,7 +14,10 @@ theme:
     - navigation.top
     - search.suggest
 plugins:
-  - search
+  - search:
+      lang:
+        - th
+        - en
   - i18n:
       docs_structure: suffix
       reconfigure_material: true
@@ -38,6 +41,9 @@ plugins:
             มอนสเตอร์: Monsters
             แมพ: Maps
             กาชา: Gacha
+validation:
+  nav:
+    not_found: ignore
 nav:
   - หน้าแรก: index.md
   - เริ่มต้นเล่น: "#"
@@ -61,3 +67,4 @@ extra_css:
   - stylesheets/extra.css
 extra_javascript:
   - javascripts/lang.js
+  - javascripts/nav.js
