@@ -7,6 +7,7 @@ Thai has no spaces between words and the theme's search splits text only on
    the same way the theme already does for Chinese.
 """
 import json
+import logging
 import re
 from pathlib import Path
 
@@ -15,6 +16,8 @@ from mkdocs.plugins import event_priority
 from pythainlp.corpus.common import thai_words
 from pythainlp.tokenize import word_tokenize
 from pythainlp.util import Trie
+
+log = logging.getLogger("mkdocs.hooks.thai_search")
 
 # Game words the tokenizer's dictionary would cut into pieces. Add new ones here.
 EXTRA_WORDS = {"ดาเมจ", "จอยคอนโทรลเลอร์", "กาชา"}
@@ -38,6 +41,8 @@ def on_post_build(config):
     site = Path(config["site_dir"])
     index = site / "search" / "search_index.json"
     if not index.exists():
+        # A warning keeps a plain local build working and makes `mkdocs build --strict` fail.
+        log.warning("thai_search: search index not found, Thai search was NOT processed: %s", index)
         return
     data = json.loads(index.read_text(encoding="utf-8"))
     for doc in data["docs"]:
