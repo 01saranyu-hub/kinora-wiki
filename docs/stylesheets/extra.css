@@ -10,3 +10,7 @@
 .hero-img .hero-text h1{margin:0;font-weight:700;font-size:clamp(1.5rem,5vw,2.4rem);color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)}
 .hero-img .hero-text p{margin:.15rem 0 0;color:#fff;opacity:.92;font-size:clamp(.85rem,2.6vw,1.1rem);text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .hero{padding-top:1.2rem}
+.hero-img p:has(img){margin:0}
+@media screen and (max-width:44.9375em){
+  .hero-img .hero-text{position:static;padding:.8rem 1rem .9rem;background:rgb(10,8,25)}
+}
